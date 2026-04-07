@@ -1,0 +1,198 @@
+/* ======== ESTILOS GERAIS ======== */
+body {
+    font-family: 'Roboto', sans-serif; /* Fonte padrão */
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+h1, h2, h3 {
+    font-family: 'Montserrat', sans-serif; /* Fonte dos títulos */
+    color: #c0392b; /* Vermelho pizza */
+}
+
+h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+}
+
+section {
+    padding: 60px 0;
+}
+
+/* ======== CABEÇALHO ======== */
+header {
+    background-color: #ffffff;
+    padding: 20px 0;
+    border-bottom: 1px solid #eee;
+    position: fixed; /* Fixa o menu no topo */
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo {
+    margin: 0;
+    font-size: 1.8rem;
+    color: #c0392b;
+    text-decoration: none;
+}
+
+header nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+header nav li {
+    display: inline-block;
+    margin-left: 25px;
+}
+
+header nav a {
+    text-decoration: none;
+    color: #555;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+header nav a:hover {
+    color: #c0392b;
+}
+
+/* ======== SEÇÃO HERO ======== */
+#hero {
+    /* Use uma foto de pizza aqui */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://via.placeholder.com/1500x800?text=Sua+Foto+de+Pizza+Aqui');
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    text-align: center;
+    padding: 180px 0 140px 0; /* Mais padding para compensar o header fixo */
+}
+
+#hero h2 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+#hero p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.cta-button {
+    background-color: #27ae60; /* Verde "WhatsApp" */
+    color: #fff;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: #2ecc71;
+}
+
+/* ======== SEÇÃO CARDÁPIO ======== */
+#cardapio {
+    background-color: #fff;
+}
+
+.menu-grid {
+    display: grid;
+    /* Cria 2 colunas em telas médias e 4 em telas grandes */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.menu-item {
+    background-color: #fdfdfd;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    overflow: hidden; /* Para a imagem se ajustar ao border-radius */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.menu-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.menu-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; /* Faz a imagem cobrir o espaço */
+}
+
+.menu-item h3 {
+    font-size: 1.5rem;
+    padding: 15px 20px 0 20px;
+    margin-bottom: 10px;
+}
+
+.menu-item p {
+    padding: 0 20px;
+    font-size: 0.95rem;
+    flex-grow: 1; /* Empurra o preço para baixo */
+}
+
+.price {
+    display: block;
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #27ae60; /* Verde */
+    padding: 15px 20px;
+    background-color: #f9f9f9;
+    text-align: right;
+}
+
+/* ======== SEÇÃO CONTATO ======== */
+.contato-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.info p {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+.map iframe {
+    width: 100%;
+    height: 350px;
+    border: 0;
+    border-radius: 8px;
+}
+
+/* ======== RODAPÉ ======== */
+footer {
+    background-color: #333;
+    color: #aaa;
+    text-align: center;
+    padding: 25px 0;
+    margin-top: 0;
+}

@@ -1,0 +1,61 @@
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula de PWII - Login</title>
+    <link rel="stylesheet" type="text/css" href="estilo.css">
+    
+    <script language="JavaScript">
+        function Login() {
+            const campoUser = document.frm_login.txt_user;
+            const campoPass = document.frm_login.txt_pass;
+            
+            const usuario = campoUser.value;
+            const senha = campoPass.value;
+
+
+            if (usuario === "" || senha === "") {
+                alert("Por favor, preencha todos os campos.");
+                return;
+            }
+
+            if ((usuario === "etec" || usuario === "etecsapo@sp") && senha === "123a") {
+                alert("Bem-vindo! Login efetuado com sucesso.");
+                window.location.href = "file:///D:/PW2-Programa%C3%A7%C3%A3o%20web/site%20david/pizza.html";
+            } else {
+                alert("Usuário ou senha incorretos!");
+                campoUser.value = "";
+                campoPass.value = "";
+                campoUser.focus();
+            }
+        }
+    
+
+    </script>
+</head>
+<body>
+    <div class="container-centro">
+        <form name="frm_login" class="form-login">
+            <h2>Tela de Login</h2>
+            <fieldset>
+                <legend>Acesso ao Sistema</legend>
+                
+                <div class="input-group">
+                    <label for="user">Usuário ou E-mail:</label>
+                    <input type="text" id="user" name="txt_user" placeholder="Digite seu usuário" maxlength="60">
+                </div>
+
+                <div class="input-group">
+                    <label for="pass">Senha:</label>
+                    <input type="password" id="pass" name="txt_pass" placeholder="••••••••" maxlength="10">
+                </div>
+
+                <div class="button-group">
+                    <input type="button" class="btn btn-entrar" value="ENTRAR" onClick="Login()">
+                    <input type="reset" class="btn btn-limpar" value="LIMPAR">
+                </div>
+            </fieldset>
+        </form>
+    </div>
+</body>
+</html>
